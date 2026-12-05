@@ -1,0 +1,36 @@
+﻿* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  direction: rtl;
+  min-width: 320px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: 'Cairo', sans-serif;
+  background: #f5f7f5;
+  color: #17251f;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  max-width: none;
+  text-align: right;
+}
+
+h1, h2, h3, p {
+  color: inherit;
+}
+
+button, input, select {
+  font-family: inherit;
+}
